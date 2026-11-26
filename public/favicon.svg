@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Soft warm keycap outer base (bottom lip for subtle 3D keycap feel) -->
+  <rect x="6" y="8" width="52" height="50" rx="14" fill="#E3D9CC" />
+  <!-- Top pastel keycap face -->
+  <rect x="6" y="6" width="52" height="45" rx="13" fill="#FFFDF9" stroke="#D7CBB9" stroke-width="2.2" />
+  <!-- Subtle inner top highlight -->
+  <rect x="11" y="10" width="42" height="36" rx="9" fill="#FAF7F2" />
+  <!-- Minimalist 'T' letterform -->
+  <path d="M21 21h16" stroke="#2D2926" stroke-width="3.4" stroke-linecap="round" />
+  <path d="M29 21v17" stroke="#2D2926" stroke-width="3.4" stroke-linecap="round" />
+  <!-- Subtle terracotta typing cursor bar + accent dot -->
+  <rect x="41" y="19" width="3.2" height="20" rx="1.6" fill="#C96B4B" />
+  <circle cx="42.6" cy="43" r="1.8" fill="#C96B4B" opacity="0.55" />
+</svg>
