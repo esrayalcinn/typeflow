@@ -3,6 +3,7 @@
 I wanted a free, distraction-free typing trainer that actually noticed which letters I was slow on, which 2-letter combinations tripped my fingers up, and which keys I kept confusing—and then built practice rounds around *those* exact weak spots. Couldn't find one that felt right without paywalls or accounts, so I built my own.
 
 No login, no backend, no ads. Just open it, type, and watch your weak keys turn green.
+Try it live -> https://typeflow-six-beige.vercel.app/
 
 ### What it does
 - **Adaptive Weakness Engine (`src/lib/adaptive.ts`):** Measures per-key speed (using an exponential moving average that ignores pauses > 1.8s), error rate, slow 2-letter pairs (bigrams), and recurring confusions (`expected → typed`). Each round focuses on the keys holding you back.
